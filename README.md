@@ -23,6 +23,14 @@ Desenvolver um ambiente de estudo utilizando o NotebookLM para organizar, consul
 
 ---
 
+# 🔗 Acesso ao NotebookLM
+
+O caderno desenvolvido para este projeto pode ser acessado através do link abaixo:
+
+👉 https://notebooklm.google.com/notebook/f4ca2e8e-ba2f-411b-8cd4-08bdbc88a9dc
+
+---
+
 # 📚 Curadoria de Fontes
 
 As seguintes fontes foram utilizadas como base para a construção do NotebookLM:
@@ -31,37 +39,35 @@ As seguintes fontes foram utilizadas como base para a construção do NotebookLM
 
 Fonte oficial contendo conceitos básicos sobre investimentos, riscos e planejamento financeiro.
 
-Link: https://www.gov.br/cvm
+https://www.gov.br/cvm
 
 ## 2. Portal do Investidor - B3
 
 Material educativo sobre bolsa de valores, ações, ETFs e fundos imobiliários.
 
-Link: https://www.b3.com.br
+https://www.b3.com.br
 
 ## 3. Tesouro Direto - Guia do Investidor
 
 Informações sobre títulos públicos, funcionamento e vantagens do Tesouro Direto.
 
-Link: https://www.tesourodireto.com.br
+https://www.tesourodireto.com.br
 
 ## 4. Banco Central do Brasil - Educação Financeira
 
 Conteúdo sobre finanças pessoais, economia e investimentos.
 
-Link: https://www.bcb.gov.br
+https://www.bcb.gov.br
 
 ## 5. ANBIMA - Educação para Investidores
 
 Material educativo sobre mercado financeiro e produtos de investimento.
 
-Link: https://www.anbima.com.br
+https://www.anbima.com.br
 
 ---
 
 # 🤖 Engenharia de Prompts
-
-Durante a utilização do NotebookLM foram realizados diversos testes para melhorar a qualidade das respostas obtidas.
 
 ## Prompt 1
 
@@ -69,20 +75,16 @@ Durante a utilização do NotebookLM foram realizados diversos testes para melho
 
 > O que são investimentos de renda fixa e quais são seus principais exemplos?
 
-### Resposta Obtida
+### Resultado
 
-A ferramenta explicou que investimentos de renda fixa possuem regras de remuneração previamente definidas ou vinculadas a indicadores conhecidos. Foram apresentados exemplos como:
+O NotebookLM explicou que investimentos de renda fixa possuem regras de remuneração previamente definidas ou vinculadas a indicadores conhecidos.
+
+### Aprendizado Obtido
 
 * Tesouro Direto
 * CDB
 * LCI
 * LCA
-
-### Referências Utilizadas
-
-* Tesouro Direto
-* B3
-* CVM
 
 ---
 
@@ -92,21 +94,17 @@ A ferramenta explicou que investimentos de renda fixa possuem regras de remunera
 
 > Compare renda fixa e renda variável para investidores iniciantes.
 
-### Resposta Obtida
-
-A IA apresentou as diferenças entre risco, liquidez e rentabilidade das modalidades de investimento.
-
 ### Problema Encontrado
 
-A resposta inicial foi muito genérica.
+A resposta inicial foi muito ampla.
 
-### Prompt Refinado
+### Ajuste Realizado
 
 > Compare renda fixa e renda variável considerando risco, liquidez, rentabilidade e perfil do investidor iniciante.
 
 ### Resultado
 
-A resposta tornou-se mais detalhada e objetiva.
+A resposta passou a apresentar uma comparação mais detalhada e objetiva.
 
 ---
 
@@ -116,15 +114,15 @@ A resposta tornou-se mais detalhada e objetiva.
 
 > Quais erros iniciantes costumam cometer ao investir?
 
-### Resposta Obtida
+### Resultado
 
-Os principais erros identificados foram:
+Foram identificados os seguintes erros:
 
 * Não possuir reserva de emergência.
 * Investir sem planejamento.
-* Não diversificar a carteira.
+* Não diversificar os investimentos.
 * Seguir recomendações sem estudo prévio.
-* Ignorar os riscos dos investimentos.
+* Ignorar os riscos dos ativos.
 
 ---
 
@@ -132,11 +130,11 @@ Os principais erros identificados foram:
 
 ### Pergunta
 
-> Explique a importância da diversificação de investimentos utilizando exemplos práticos.
+> Explique a importância da diversificação utilizando exemplos práticos.
 
-### Resposta Obtida
+### Resultado
 
-Foi apresentada a importância de distribuir recursos entre diferentes ativos para reduzir riscos e aumentar a estabilidade da carteira.
+A IA demonstrou como a distribuição dos recursos entre diferentes ativos pode reduzir riscos e aumentar a estabilidade da carteira.
 
 ---
 
@@ -144,15 +142,19 @@ Foi apresentada a importância de distribuir recursos entre diferentes ativos pa
 
 Durante o desenvolvimento do projeto foram encontrados alguns desafios.
 
-## Problema 1: Respostas superficiais
+## Problema 1
+
+Respostas superficiais.
 
 ### Solução
 
-Criar perguntas mais específicas e fornecer contexto adicional.
+Criar prompts mais específicos e contextualizados.
 
 ---
 
-## Problema 2: Excesso de informações em uma única resposta
+## Problema 2
+
+Excesso de informações em uma única resposta.
 
 ### Solução
 
@@ -160,7 +162,9 @@ Dividir perguntas complexas em tópicos menores.
 
 ---
 
-## Problema 3: Falta de exemplos práticos
+## Problema 3
+
+Falta de exemplos práticos.
 
 ### Solução
 
@@ -168,7 +172,9 @@ Solicitar explicitamente exemplos aplicados ao mercado financeiro brasileiro.
 
 ---
 
-## Problema 4: Comparações pouco detalhadas
+## Problema 4
+
+Comparações pouco detalhadas.
 
 ### Solução
 
@@ -182,7 +188,7 @@ Solicitar respostas em formato de tabela comparativa.
 
 ### Renda Fixa
 
-São investimentos cuja remuneração segue regras definidas previamente ou vinculadas a indicadores conhecidos.
+Investimentos que apresentam regras de remuneração previamente definidas ou vinculadas a indicadores conhecidos.
 
 #### Exemplos
 
@@ -196,17 +202,17 @@ São investimentos cuja remuneração segue regras definidas previamente ou vinc
 
 * Menor risco.
 * Maior previsibilidade.
-* Boa opção para iniciantes.
+* Adequado para investidores iniciantes.
 
 #### Desvantagens
 
-* Potencial de retorno menor em comparação à renda variável.
+* Menor potencial de retorno.
 
 ---
 
 ### Renda Variável
 
-São investimentos cujo retorno depende das oscilações do mercado.
+Investimentos cujo retorno depende das oscilações do mercado.
 
 #### Exemplos
 
@@ -217,7 +223,7 @@ São investimentos cujo retorno depende das oscilações do mercado.
 
 #### Vantagens
 
-* Potencial de valorização superior.
+* Potencial de valorização elevado.
 * Possibilidade de recebimento de dividendos.
 
 #### Desvantagens
@@ -229,67 +235,57 @@ São investimentos cujo retorno depende das oscilações do mercado.
 
 ### Diversificação
 
-A diversificação consiste em distribuir os investimentos entre diferentes tipos de ativos para reduzir riscos e melhorar o equilíbrio da carteira.
+Estratégia que consiste em distribuir recursos entre diferentes tipos de ativos para reduzir riscos e melhorar o equilíbrio da carteira.
 
 ---
 
-## 📚 Glossário
+# 📚 Glossário
 
-| Conceito       | Definição                                            |
-| -------------- | ---------------------------------------------------- |
-| Liquidez       | Facilidade de converter um investimento em dinheiro. |
-| Rentabilidade  | Ganho obtido através de um investimento.             |
-| Diversificação | Distribuição dos recursos em diferentes ativos.      |
-| CDB            | Certificado de Depósito Bancário emitido por bancos. |
-| ETF            | Fundo de índice negociado na bolsa.                  |
-| FII            | Fundo de Investimento Imobiliário.                   |
-| Selic          | Taxa básica de juros da economia brasileira.         |
-| IPCA           | Índice oficial de inflação do Brasil.                |
-| Ação           | Pequena parcela do capital de uma empresa.           |
-| Volatilidade   | Grau de variação do preço de um ativo.               |
+| Termo          | Definição                                                              |
+| -------------- | ---------------------------------------------------------------------- |
+| Liquidez       | Facilidade de transformar um investimento em dinheiro.                 |
+| Rentabilidade  | Retorno obtido por um investimento.                                    |
+| Diversificação | Distribuição dos recursos em diferentes ativos.                        |
+| CDB            | Certificado de Depósito Bancário emitido por instituições financeiras. |
+| ETF            | Fundo de índice negociado em bolsa.                                    |
+| FII            | Fundo de Investimento Imobiliário.                                     |
+| Selic          | Taxa básica de juros da economia brasileira.                           |
+| IPCA           | Índice oficial de inflação do Brasil.                                  |
+| Ação           | Fração do capital social de uma empresa.                               |
+| Volatilidade   | Intensidade das variações de preço de um ativo.                        |
 
 ---
 
 # 💡 Prompts Reutilizáveis
 
-## Para Resumos
+### Para Resumos
 
 > Resuma este material destacando os conceitos mais importantes para um investidor iniciante.
 
----
-
-## Para Comparações
+### Para Comparações
 
 > Compare os investimentos abaixo considerando risco, liquidez, rentabilidade e perfil recomendado.
 
----
-
-## Para Revisão
+### Para Revisão
 
 > Crie 10 perguntas e respostas sobre os conceitos apresentados neste material.
 
----
-
-## Para Aprofundamento
+### Para Aprofundamento
 
 > Explique este conceito utilizando exemplos práticos do mercado brasileiro.
 
----
-
-## Para Simulação de Estudos
+### Para Planejamento
 
 > Monte um plano de estudos de 7 dias para aprender os fundamentos dos investimentos.
 
----
+### Para Autoavaliação
 
-## Para Criação de Quiz
-
-> Gere um quiz com 15 perguntas de múltipla escolha sobre investimentos utilizando as fontes fornecidas.
+> Gere um quiz com 15 perguntas de múltipla escolha sobre investimentos baseado nas fontes fornecidas.
 
 ---
 
 # 🚀 Conclusão
 
-O NotebookLM demonstrou ser uma ferramenta eficiente para organizar informações, gerar resumos, responder perguntas complexas e facilitar o aprendizado sobre investimentos. A utilização de técnicas de engenharia de prompts permitiu obter respostas mais precisas e contextualizadas, contribuindo para uma compreensão mais profunda dos conceitos financeiros.
+O NotebookLM demonstrou ser uma ferramenta eficiente para organizar informações, gerar resumos, responder dúvidas complexas e facilitar o aprendizado sobre investimentos. A utilização de técnicas de engenharia de prompts permitiu obter respostas mais precisas e contextualizadas, contribuindo para uma compreensão mais profunda dos conceitos financeiros.
 
-Este projeto serviu como uma experiência prática na aplicação de inteligência artificial aos estudos, demonstrando como a tecnologia pode apoiar a construção de conhecimento de forma estruturada, dinâmica e acessível.
+Este projeto evidencia como a inteligência artificial pode ser utilizada como apoio ao estudo, promovendo aprendizado estruturado, autonomia na busca por conhecimento e desenvolvimento de habilidades analíticas voltadas ao mercado financeiro.
